@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Practice Projects (Alternate Style)</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff9f5;
+      color: #444;
+    }
+
+    h1, h2, h3 {
+      margin: 8px 0;
+    }
+
+    /* 1. Portfolio Page */
+    .portfolio {
+      background: #ffe9d6;
+      padding: 25px;
+      margin: 20px;
+      border-left: 6px solid #ff7b54;
+      border-radius: 8px;
+      text-align: left;
+    }
+    .portfolio img {
+      float: right;
+      width: 100px;
+      border-radius: 50%;
+      border: 3px solid #ff7b54;
+      margin-left: 15px;
+    }
+    .portfolio ul {
+      padding-left: 20px;
+    }
+    .portfolio li {
+      margin: 4px 0;
+    }
+
+    /* 2. Login Form */
+    .login-form {
+      background: #fafafa;
+      width: 320px;
+      margin: 30px auto;
+      padding: 25px;
+      border: 2px solid #ddd;
+      border-radius: 12px;
+      text-align: left;
+    }
+    .login-form label {
+      font-weight: bold;
+      display: block;
+      margin: 10px 0 4px;
+    }
+    .login-form input {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 12px;
+      border: 1px solid #bbb;
+      border-radius: 4px;
+    }
+    .login-form button {
+      width: 100%;
+      padding: 10px;
+      background: #ff7b54;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .login-form button:hover {
+      background: #e8633c;
+    }
+
+    /* 3. Product Card */
+    .product-card {
+      background: #fdf6e3;
+      width: 270px;
+      margin: 20px auto;
+      padding: 20px;
+      border: 1px solid #e0c097;
+      border-radius: 12px;
+      text-align: left;
+    }
+    .product-card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+    .product-card h3 {
+      margin: 8px 0;
+      color: #b3541e;
+    }
+    .product-card p {
+      color: #2d6a4f;
+      font-weight: bold;
+    }
+    .product-card button {
+      padding: 8px 15px;
+      background: #2d6a4f;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .product-card button:hover {
+      background: #1b4332;
+    }
+
+    /* 4. Hero Section */
+    .hero {
+      background: url("https://via.placeholder.com/1200x300/ffdac1/333?text=Creative+Design") no-repeat center;
+      background-size: cover;
+      color: #222;
+      text-align: center;
+      padding: 90px 20px;
+    }
+    .hero h1 {
+      font-size: 2.3em;
+      background: rgba(255,255,255,0.8);
+      display: inline-block;
+      padding: 8px 20px;
+      border-radius: 6px;
+    }
+    .hero p {
+      margin: 12px 0;
+      font-size: 18px;
+      background: rgba(255,255,255,0.7);
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 6px;
+    }
+    .hero button {
+      padding: 10px 18px;
+      margin-top: 12px;
+      background: #ff7b54;
+      border: none;
+      border-radius: 4px;
+      color: white;
+      cursor: pointer;
+    }
+    .hero button:hover {
+      background: #e8633c;
+    }
+
+    /* 5. Responsive Layout */
+    .grid-boxes {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      margin: 30px;
+    }
+    .grid-boxes div {
+      background: #ffe5d9;
+      flex: 1 1 22%;
+      margin: 10px;
+      padding: 40px;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: bold;
+      border: 2px dashed #ff7b54;
+    }
+    @media (max-width: 768px) {
+      .grid-boxes div {
+        flex: 1 1 45%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Portfolio Page -->
+  <section class="portfolio">
+    <img src="/Part2/img3.jpeg" alt="Profile Picture">
+    <h2>Chhavi Kumari</h2>
+    <p>Creative web enthusiast, exploring frontend and backend with curiosity and passion.</p>
+    <h3>Skills</h3>
+    <ul>
+      <li>Bootstrap</li>
+      <li>Node.js</li>
+      <li>MongoDB</li>
+      <li>Express</li>
+    </ul>
+    <h3>Contact</h3>
+    <p>Email: chhavi.kumari@example.com</p>
+    <p>LinkedIn: linkedin.com/in/chhavi</p>
+  </section>
+
+  <!-- 2. Login Form -->
+  <section class="login-form">
+    <h3>User Login</h3>
+    <form>
+      <label for="user">Username</label>
+      <input type="text" id="user" placeholder="Enter username" required>
+      <label for="pass">Password</label>
+      <input type="password" id="pass" placeholder="Enter password" required>
+      <button type="submit">Sign In</button>
+    </form>
+  </section>
+
+  <!-- 3. Product Card -->
+  <section class="product-card">
+    <img src="/Part2/img 4.webp" alt="Product">
+    <h3>Smart Watch</h3>
+    <p>$79.99</p>
+    <button>Add to Cart</button>
+  </section>
+
+  <!-- 4. Hero Section -->
+  <section class="hero">
+    <h1>Explore Creative Web Design</h1>
+    <p>Learn. Build. Grow.</p>
+    <button>Start Now</button>
+  </section>
+
+  <!-- 5. Responsive Layout -->
+  <section class="grid-boxes">
+    <div>One</div>
+    <div>Two</div>
+    <div>Three</div>
+    <div>Four</div>
+  </section>
+
+</body>
+</html>
